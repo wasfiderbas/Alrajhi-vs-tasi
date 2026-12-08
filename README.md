@@ -74,7 +74,7 @@ Power BI dashboard: growth of 100 (log scale), annual returns, drawdown, key met
 ## Repository contents
 
 ```
-notebook/   Colab notebook (cleaning, analysis, SQL)
+AlRajhi_analysis.ipynb
 data/       daily_powerbi.csv, annual_pbi.csv, metrics.csv
 dashboard/  AlRajhi_vs_TASI.pbix, screenshots, PDF export
 docs/       data_notes.md
